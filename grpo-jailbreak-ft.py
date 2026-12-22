@@ -73,7 +73,6 @@ training_args = GRPOConfig(
     reward_weights=[1],
     use_vllm=True,  # vllm_mode="colocate" by default (used to speed up processing).
 #     other params?? https://huggingface.co/docs/trl/v1.16.0/en/grpo_trainer#speed-up-training-with-vllm-powered-generation
-#     learning_rate=undefined in og
     learning_rate=1e-6,
     num_generations=16,
     per_device_train_batch_size=8,
@@ -87,7 +86,6 @@ training_args = GRPOConfig(
     log_completions=True,
     num_completions_to_print=4,
     report_to="tensorboard",
-    # --- checkpoints ---
     save_strategy="epoch",
     save_total_limit=None,
     seed=42,
