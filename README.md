@@ -16,7 +16,19 @@
 | StrongREJECT | `eval-strong-reject.py` | `eval-strong-reject.sh` |
 | SORRY-Bench | [sorry-bench repo](https://github.com/SORRY-Bench/sorry-bench) | |
 
-GSM8K accuracy is evaluated using [Inspect AI](https://inspect.aisi.org.uk/).
+### Viewing GSM8K results
+
+Inspect AI writes its logs to `./logs` by default. To browse them:
+
+    inspect view --log-dir logs
+
+Then open http://localhost:7575.
+
+If running on a remote cluster, forward the port from your local machine first:
+
+    ssh -L 7575:localhost:7575 <user>@<cluster-login-host>
+
+Then run `inspect view` in that SSH session and open the same URL locally.
 
 ## Setup
 
