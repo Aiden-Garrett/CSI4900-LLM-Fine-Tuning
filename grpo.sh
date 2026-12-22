@@ -22,4 +22,4 @@ accelerate launch \
     --num_processes=1 \
     --mixed_precision=bf16 \
     --main_process_port=$MASTER_PORT \
-    grpo-safer.py
+    grpo-jailbreak-ft.py

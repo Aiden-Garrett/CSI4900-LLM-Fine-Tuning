@@ -1,0 +1,12 @@
+trl
+datasets
+trl
+peft
+math_verify
+vllm
+# inspect_ai
+tensorboard
+
+torch
+transformers
+accelerate
